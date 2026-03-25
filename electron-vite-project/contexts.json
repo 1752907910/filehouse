@@ -1,0 +1,19 @@
+{
+  "activeInstanceId": "e2d27ffa-eec4-4263-b83f-5655e8b1c2e1",
+  "instances": [
+    {
+      "instanceId": "e2d27ffa-eec4-4263-b83f-5655e8b1c2e1",
+      "name": "实例 1",
+      "cacheDir": "E:\\testweb\\electron-vite-project\\cache\\e2d27ffa-eec4-4263-b83f-5655e8b1c2e1",
+      "activePageId": "c1df9923-e2a0-4ed0-b58e-40e2c5390a84",
+      "pages": [
+        {
+          "id": "c1df9923-e2a0-4ed0-b58e-40e2c5390a84",
+          "title": "首页",
+          "url": "https://fxg.jinritemai.com/ffa/mshop/homepage/index",
+          "suspended": false
+        }
+      ]
+    }
+  ]
+}
