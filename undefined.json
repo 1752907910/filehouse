@@ -1,0 +1,18 @@
+{
+  "activeInstanceId": "9f82bf05-ef21-44c6-8e81-e57f656fc39a",
+  "instances": [
+    {
+      "instanceId": "9f82bf05-ef21-44c6-8e81-e57f656fc39a",
+      "name": "实例 1",
+      "cacheDir": "E:\\testweb\\electron-vite-project\\cache\\9f82bf05-ef21-44c6-8e81-e57f656fc39a",
+      "activePageId": "47bc87a8-af83-49df-ac17-cd953781d33e",
+      "pages": [
+        {
+          "id": "47bc87a8-af83-49df-ac17-cd953781d33e",
+          "title": "新页面",
+          "url": ""
+        }
+      ]
+    }
+  ]
+}
